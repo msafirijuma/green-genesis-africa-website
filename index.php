@@ -241,5 +241,5 @@ $configSiteName = $config['site_name'];
   </div>
 </section>
 
-<?php include 'includes/footer.php'; ?>
+<?php include 'includes/footer1.php'; ?>
 <script src="assets/js/script.js"></script>

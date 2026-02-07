@@ -16,7 +16,7 @@ $message = htmlspecialchars(trim($_POST['message'] ?? ''), ENT_QUOTES, 'UTF-8');
 
 // Honeypot check
 if (!empty($_POST['website_url'])) {
-    // Bot detected – silent fail or log
+    // Detected as bot submission
     header("Location: pages/contact.php?status=invalid");
     exit();
 }
@@ -31,7 +31,7 @@ if (empty($name) || strlen($name) < 2 || strlen($name) > 100 ||
 }
 
 // Send email (basic mail() – upgrade to PHPMailer after hosting)
-$to = "info@greengenesis.co.tz"; // CHANGE THIS
+$to = "info@greengenesis.co.tz";
 $subject = "New Website Inquiry - $product";
 $body = "Name: $name\nEmail: $email\nPhone: $phone\nInterested In: $product\nMessage:\n$message";
 $headers = "From: no-reply@greengenesis.co.tz\r\nReply-To: $email\r\n";

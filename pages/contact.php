@@ -11,7 +11,8 @@ include '../includes/header.php';
 ?>
 
 <!-- Floating WhatsApp Button with Animation -->
-<a href="#" target="_blank" 
+<a href="https://wa.me/255655722241" 
+    target="_blank" 
     class="whatsapp-float position-fixed bottom-50 end-0 m-4 btn btn-success btn-md rounded-circle shadow-md d-flex align-items-center justify-content-center" 
     style="z-index: 9999; width:65px; height:65px; font-size:2.0rem; animation: pulse 2s infinite;">
     <i class="fab fa-whatsapp"></i>
@@ -46,7 +47,7 @@ include '../includes/header.php';
               </div>
             <?php endif; ?>
 
-            <form action="../process.php" method="POST" id="contactForm">
+            <form action="../process.php" method="POST" id="contactForm" enctype="multipart/form-data">
               <input type="hidden" name="csrf_token" value="<?php echo $_SESSION['csrf_token']; ?>">
 
               <!-- Honeypot field – detecting bots -->
@@ -56,19 +57,19 @@ include '../includes/header.php';
 
               <div class="mb-3">
                 <label for="name" class="form-label">Full Name <span class="text-danger">*</span></label>
-                <input type="text" class="form-control" id="name" name="name" required minlength="2" maxlength="100">
+                <input type="text" placeholder="Name should have atleast 2 characters" class="form-control" id="name" name="name" required minlength="2" maxlength="100">
                 <div class="invalid-feedback">Name must be 2-100 characters.</div>
               </div>
 
               <div class="mb-3">
                 <label for="email" class="form-label">Email Address <span class="text-danger">*</span></label>
-                <input type="email" class="form-control" id="email" name="email" required>
+                <input type="email" placeholder="example@gmail.com" class="form-control" id="email" name="email" required>
                 <div class="invalid-feedback">Please enter a valid email address.</div>
               </div>
 
               <div class="mb-3">
                 <label for="phone" class="form-label">Phone Number (with country code) <span class="text-danger">*</span></label>
-                <input type="tel" class="form-control" id="phone" name="phone" required pattern="\+?[0-9]{9,15}">
+                <input type="tel" placeholder="Phone must be valid format (e.g. +255712345678)." class="form-control" id="phone" name="phone" required pattern="\+?[0-9]{9,15}">
                 <div class="invalid-feedback">Phone must be valid format (e.g. +255712345678).</div>
               </div>
 
@@ -87,7 +88,7 @@ include '../includes/header.php';
 
               <div class="mb-3">
                 <label for="message" class="form-label">Your Message <span class="text-danger">*</span></label>
-                <textarea class="form-control" id="message" name="message" rows="5" required minlength="10" maxlength="1000"></textarea>
+                <textarea class="form-control" placeholder="Write your inquiry here with atleast 10 characters." id="message" name="message" rows="5" required minlength="10" maxlength="1000"></textarea>
                 <div class="invalid-feedback">Message must be at least 10 characters.</div>
               </div>
 
@@ -103,10 +104,25 @@ include '../includes/header.php';
           <div class="card-body">
             <h3 class="text-success mb-4">Our Contact Details</h3>
             <ul class="list-unstyled">
-              <li class="mb-4"><i class="fas fa-map-marker-alt text-success me-2 fa-lg"></i>Dar es Salaam, Tanzania</li>
-              <li class="mb-4"><i class="fas fa-phone text-success me-2 fa-lg"></i>+255 XXX XXX XXX</li>
-              <li class="mb-4"><i class="fas fa-envelope text-success me-2 fa-lg"></i>info@greengenesis.co.tz</li>
-              <li class="mb-4"><i class="fab fa-whatsapp text-success me-2 fa-lg"></i>+255 XXX XXX XXX (WhatsApp)</li>
+              <li class="mb-4"><img src="../assets/images/logo1.png" alt="Green Genesis Africa Logo" class="img-fluid me-3" style="max-width: 60px; height: auto;">Green Genesis Africa Limited</li>
+              <li class="mb-4"><i class="fas fa-phone text-success me-2 fa-lg"></i>
+                <a href="tel:+255655722241" class="text-decoration-none text-dark">+255 655 722 241</a> / 
+                <a href="tel:+255747846822" class="text-decoration-none text-dark">+255 747 846 822</a>
+              </li>
+              <li class="mb-4"><i class="fas fa-envelope text-success me-3 fa-lg"></i>gga.limited@yahoo.com</li>
+              <li class="mb-4"><i class="fab fa-whatsapp text-success me-2 fa-lg"></i>
+                <a href="https://wa.me/255655722241" target="_blank" class="text-decoration-none text-dark">+255 655 722 241</a>
+              </li>
+              
+              <!-- Address -->
+              <li><i class="fas fa-map-marker-alt text-success me-3 fa-lg"></i><span>Head Office</span>
+                <div class="ms-5 mt-2">
+                  <span class="d-inline-block muted mb-2">P.O Box 72541, Dar es salaam</span><br>
+                  <span class="d-inline-block muted mb-2">Ilala, CBD ward Kisutu</span><br>
+                  <span class="d-inline-block muted mb-2">Seifee House 2nd floor, Postcode 11104,</span><br>
+                  <span class="d-inline-block muted mb-2">U.W.T Bibi Titi, plot no 37</span>
+                </div>
+              </li>
             </ul>
 
             <h5 class="text-success mt-4 mb-3">Follow Us</h5>

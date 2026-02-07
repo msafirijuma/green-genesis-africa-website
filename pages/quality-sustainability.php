@@ -7,7 +7,7 @@ include '../includes/header.php';
 <section class="py-5 bg-success text-white text-center" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('assets/images/hero/quality-sustainability-hero.jpg'); background-size: cover; background-position: center; min-height: 50vh; display: flex; align-items: center;">
   <div class="container" data-aos="fade-up">
     <h1 class="display-4 fw-bold mb-3">Quality & Sustainability</h1>
-    <p class="lead">Excellence in every step – from farm to final delivery, with a deep commitment to protecting our environment and future generations</p>
+    <p class="lead">Excellence in every step - from farm to final delivery, with a deep commitment to protecting our environment and future generations</p>
   </div>
 </section>
 
@@ -90,9 +90,9 @@ include '../includes/header.php';
     </div>
 
     <!-- CTA -->
-    <div class="text-center mt-5" data-aos="zoom-in">
+    <div class="text-center mt-5 pt-3 pt-lg-4" data-aos="zoom-in">
       <a href="../pages/contact.php" class="btn btn-success btn-lg">Inquire About Our Standards & Practices</a>
-      <p class="mt-3 text-muted">Contact us for detailed quality specifications, sustainability initiatives, or partnership opportunities.</p>
+      <p class="mt-3 text-muted lead">Contact us for detailed quality specifications, sustainability initiatives, or partnership opportunities.</p>
     </div>
   </div>
 </section>

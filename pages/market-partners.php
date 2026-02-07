@@ -53,8 +53,8 @@ include '../includes/header.php';
       </div>
     </div>
 
-    <!-- Core Services (brief integration) -->
-    <div class="row mt-5" data-aos="fade-up">
+    <!-- Core Services -->
+    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
       <div class="col-12">
         <h3 class="text-center mb-4">Core Services Supporting Our Market Reach</h3>
         <div class="row g-4 text-center">
@@ -83,8 +83,8 @@ include '../includes/header.php';
       </div>
     </div>
 
-    <!-- New: Export Markets Details -->
-    <div class="row mt-5" data-aos="fade-up">
+    <!-- Export Markets Details -->
+    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
       <div class="col-12">
         <h3 class="text-center mb-4">Export Markets & Expansion</h3>
         <div class="card border-0 shadow-lg">
@@ -102,8 +102,8 @@ include '../includes/header.php';
       </div>
     </div>
 
-    <!-- New: Testimonials Section (Carousel) -->
-    <div class="row mt-5" data-aos="fade-up">
+    <!--Testimonials Section (Carousel) -->
+    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
       <div class="col-12">
         <h3 class="text-center mb-4">What Our Partners Say</h3>
         <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
@@ -137,8 +137,8 @@ include '../includes/header.php';
       </div>
     </div>
 
-    <!-- New: Final Market Stats -->
-    <div class="row text-center mt-5" data-aos="zoom-in">
+    <!-- Final Market Stats -->
+    <div class="row text-center mt-5 pt-3 pt-lg-4" data-aos="zoom-in">
       <div class="col-md-3 mb-4">
         <div class="p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold">Multiple</h3>
@@ -166,7 +166,7 @@ include '../includes/header.php';
     </div>
 
     <!-- CTA -->
-    <div class="text-center mt-5" data-aos="zoom-in">
+    <div class="text-center mt-5 pt-4" data-aos="zoom-in">
       <a href="../pages/contact.php" class="btn btn-success btn-lg">Become Our Partner or Inquire</a>
       <p class="mt-3 text-muted">Contact us for collaboration opportunities, supply chain inquiries, or market partnerships.</p>
     </div>

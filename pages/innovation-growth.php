@@ -11,11 +11,11 @@ include '../includes/header.php';
   </div>
 </section>
 
-<!-- Team Motivation Paragraph (adapted for innovation/growth theme) -->
-<section class="py-5 bg-light">
+<!-- Team Motivation -->
+<section class="pt-5 bg-light">
   <div class="container text-center">
     <h2 class="mb-4">Driven by Vision and Forward Momentum</h2>
-    <p class="lead mb-5">Our team is fueled by a shared passion for progress – pushing boundaries in farming technology, expanding opportunities, and securing financial strength to turn sustainable ideas into lasting impact. Every decision is guided by one goal: to create value today while building a resilient, profitable future for Tanzanian agriculture and the communities we serve.</p>
+    <p class="lead mb-5">Our team is fueled by a shared passion for progress - pushing boundaries in farming technology, expanding opportunities, and securing financial strength to turn sustainable ideas into lasting impact. Every decision is guided by one goal: to create value today while building a resilient, profitable future for Tanzanian agriculture and the communities we serve.</p>
   </div>
 </section>
 
@@ -65,7 +65,7 @@ include '../includes/header.php';
     </div>
 
     <!-- Financial Strength -->
-    <div class="row mt-5" data-aos="fade-up">
+    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
       <div class="col-12">
         <div class="card border-0 shadow-lg">
           <div class="card-header bg-success text-white text-center">
@@ -87,7 +87,7 @@ include '../includes/header.php';
     </div>
 
     <!-- Stats Counters Section -->
-    <div class="row text-center mt-5" data-aos="zoom-in">
+    <div class="row text-center mt-5 pt-4 pt-lg-5" data-aos="zoom-in">
       <div class="col-md-3 mb-4">
         <div class="p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold counter" data-target="150">0</h3>
@@ -115,9 +115,9 @@ include '../includes/header.php';
     </div>
 
     <!-- CTA -->
-    <div class="text-center mt-5" data-aos="zoom-in">
+    <div class="text-center mt-5 pt-3 pt-lg-4" data-aos="zoom-in">
       <a href="../pages/contact.php" class="btn btn-success btn-lg">Partner With Us for Future Growth</a>
-      <p class="mt-3 text-muted">Contact us for collaboration, investment opportunities, or innovation partnerships.</p>
+      <p class="mt-3 text-muted lead">Contact us for collaboration, investment opportunities, or innovation partnerships.</p>
     </div>
   </div>
 </section>
