@@ -16,7 +16,7 @@ include '../includes/header.php';
   <div class="container">
     <p class="text-center lead mb-5">At Green Genesis Africa LTD, quality and sustainability are inseparable. We uphold the highest standards to deliver safe, reliable products while implementing eco-friendly practices that ensure long-term productivity and environmental health.</p>
 
-    <div class="row g-5">
+    <div class="row g-5 mx-auto pt-2 pb-4">
       <!-- Quality Assurance -->
       <div class="col-lg-6" data-aos="fade-right">
         <div class="card border-0 shadow-lg h-100">

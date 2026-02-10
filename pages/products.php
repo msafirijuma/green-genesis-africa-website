@@ -16,11 +16,11 @@ include '../includes/header.php';
   <div class="container">
     <p class="text-center lead mb-5">Premium agricultural products with strict quality assurance, traceability, and compliance with national and international standards.</p>
 
-    <div class="row g-4">
+    <div class="row g-4 mx-auto pt-2 pb-4">
       <!-- Tobacco -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
         <div class="card h-100 border-0 shadow-lg text-center">
-          <img src="../assets/images/products/IMG-20260202-WA0036.jpg" class="card-img-top" alt="Tobacco Field" style="height:180px; object-fit:cover;">
+          <img src="../assets/images/products/tob.jpg" class="card-img-top" alt="Tobacco Field" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Tobacco</h5>
             <p class="card-text small">Flue-Cured Virginia & Air-Cured Tobacco</p>
@@ -44,7 +44,7 @@ include '../includes/header.php';
       <!-- Livestock -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
         <div class="card h-100 border-0 shadow-lg text-center">
-          <img src="../assets/images/products/IMG-20260202-WA0058.jpg" class="card-img-top" alt="Livestock Herd" style="height:180px; object-fit:cover;">
+          <img src="../assets/images/products/livestock-banner.jpg" class="card-img-top" alt="Livestock Herd" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Livestock</h5>
             <p class="card-text small">Cattle, goats, and sheep</p>
@@ -56,7 +56,7 @@ include '../includes/header.php';
       <!-- Avocado -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
         <div class="card h-100 border-0 shadow-lg text-center">
-          <img src="../assets/images/products/IMG-20260202-WA0031.jpg" class="card-img-top" alt="Avocado Orchard" style="height:180px; object-fit:cover;">
+          <img src="../assets/images/products/avocado1.jpg" class="card-img-top" alt="Avocado Orchard" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Avocado</h5>
             <p class="card-text small">Hass, Fuerte, and local varieties</p>
@@ -74,7 +74,7 @@ include '../includes/header.php';
   </div>
 </section>
 
-<!-- Modals with Gallery + Certifications + Logos -->
+<!-- Tobacco Modal  -->
 <div class="modal fade" id="modalTobacco" tabindex="-1" aria-labelledby="modalTobaccoLabel" aria-hidden="true">
   <div class="modal-dialog modal-xl modal-dialog-centered">
     <div class="modal-content">
@@ -89,13 +89,25 @@ include '../includes/header.php';
             <div id="tobaccoCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
               <div class="carousel-inner">
                 <div class="carousel-item active">
-                  <img src="assets/images/products/tobacco-field.jpg" class="d-block w-100 rounded" alt="Tobacco Field">
+                  <img src="../assets/images/products/tobacco-field.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Tobacco Field">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/tobacco-leaves.jpg" class="d-block w-100 rounded" alt="Flue-Cured Virginia Tobacco Leaves">
+                  <img src="../assets/images/products/farming-practices2.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Flue-Cured Virginia Tobacco Leaves">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/tobacco-harvest.jpg" class="d-block w-100 rounded" alt="Tobacco Harvest">
+                  <img src="../assets/images/products/farming-practices4.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Flue-Cured Virginia Tobacco Leaves">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/farming-practices5.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Flue-Cured Virginia Tobacco Leaves">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/farming-practices8.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Flue-Cured Virginia Tobacco Leaves">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/tob.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Tobacco Harvest">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/tobbaco-package.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Tobacco Packaging">
                 </div>
               </div>
               <button class="carousel-control-prev" type="button" data-bs-target="#tobaccoCarousel" data-bs-slide="prev">
@@ -122,10 +134,13 @@ include '../includes/header.php';
             <!-- Certification Logos -->
             <div class="mt-4">
               <h6 class="mb-2">Certifications & Compliance</h6>
-              <img src="assets/images/certifications/tbs-logo.png" alt="TBS Certification" style="height:50px; margin-right:10px;">
-              <img src="assets/images/certifications/traceability-icon.png" alt="Traceability" style="height:50px; margin-right:10px;">
-              <img src="assets/images/certifications/sustainable-icon.png" alt="Sustainable Practices" style="height:50px;">
-              <!-- Add real logos if available (e.g. GlobalG.A.P., Rainforest Alliance if certified) -->
+              <img src="../assets/images/certifications/tbs-logo.png" class="img-fluid" alt="TBS Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/tra-logo.png" class="img-fluid" alt="TRA Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/ttb-logo.jfif" class="img-fluid" alt="TTB Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/tphpa-logo.png" class="img-fluid" alt="TPHPA Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/torita-logo.jfif" class="img-fluid" alt="TORITA Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/tcje-logo.jfif" class="img-fluid" alt="TCJE Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/tccia-logo.png" class="img-fluid" alt="TCCA Certification" style="height:70px; margin-right:10px;">
             </div>
           </div>
         </div>
@@ -138,7 +153,6 @@ include '../includes/header.php';
   </div>
 </div>
 
-<!-- Repeat similar structure for Maize, Livestock, Avocado modals -->
 <!-- Maize Modal -->
 <div class="modal fade" id="modalMaize" tabindex="-1" aria-labelledby="modalMaizeLabel" aria-hidden="true">
   <div class="modal-dialog modal-xl modal-dialog-centered">
@@ -153,13 +167,31 @@ include '../includes/header.php';
             <div id="maizeCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
               <div class="carousel-inner">
                 <div class="carousel-item active">
-                  <img src="assets/images/products/maize-field.jpg" class="d-block w-100 rounded" alt="Maize Field">
+                  <img src="../assets/images/products/maize-field.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Field">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/maize-harvest.jpg" class="d-block w-100 rounded" alt="Maize Harvest">
+                  <img src="../assets/images/products/maize-tractor.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Harvest">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/maize-grains.jpg" class="d-block w-100 rounded" alt="Maize Grains">
+                  <img src="../assets/images/products/maize-grains.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Grains">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/maize1.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Grains">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/maize-luggage.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Luggage">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/maize-packaging.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Packaging">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/maize-store.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Store">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/maize-transport1.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Transport">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/maize-transport2.jpg" class="d-block w-100 rounded" style="height: 400px;" alt="Maize Transport">
                 </div>
               </div>
               <button class="carousel-control-prev" type="button" data-bs-target="#maizeCarousel" data-bs-slide="prev">
@@ -182,8 +214,11 @@ include '../includes/header.php';
             </ul>
             <div class="mt-4">
               <h6 class="mb-2">Certifications & Compliance</h6>
-              <img src="assets/images/certifications/tbs-logo.png" alt="TBS Certification" style="height:50px; margin-right:10px;">
-              <img src="assets/images/certifications/food-safety-icon.png" alt="Food Safety" style="height:50px; margin-right:10px;">
+              <img src="../assets/images/certifications/tbs-logo.png" class="img-fluid" alt="TBS Certification" style="height:70px; margin-right:10px;">
+              <img src="../assets/images/certifications/tra-logo.png" alt="TRA Certification" style="height:70px;">
+              <img src="../assets/images/certifications/nfra-logo.jfif" alt="NFRA Certification" style="height:70px;">
+              <img src="../assets/images/certifications/tphpa-logo.png" alt="TPHPA Certification" style="height:70px;">
+              <img src="../assets/images/certifications/brela-logo.png" alt="BRELA Certification" style="height:70px;">
             </div>
           </div>
         </div>
@@ -210,13 +245,19 @@ include '../includes/header.php';
             <div id="livestockCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
               <div class="carousel-inner">
                 <div class="carousel-item active">
-                  <img src="assets/images/products/livestock-herd.jpg" class="d-block w-100 rounded" alt="Livestock Herd">
+                  <img src="../assets/images/products/livestock2.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Livestock Herd">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/cattle-grazing.jpg" class="d-block w-100 rounded" alt="Cattle Grazing">
+                  <img src="../assets/images/products/livestock4.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Cattle Grazing">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/goats.jpg" class="d-block w-100 rounded" alt="Goats">
+                  <img src="../assets/images/products/livestock3.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Goats">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/livestock5.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Goats">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/livestock1.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Goats">
                 </div>
               </div>
               <button class="carousel-control-prev" type="button" data-bs-target="#livestockCarousel" data-bs-slide="prev">
@@ -240,8 +281,8 @@ include '../includes/header.php';
             </ul>
             <div class="mt-4">
               <h6 class="mb-2">Certifications & Compliance</h6>
-              <img src="assets/images/certifications/veterinary-icon.png" alt="Veterinary Compliance" style="height:50px; margin-right:10px;">
-              <img src="assets/images/certifications/ethical-sourcing.png" alt="Ethical Sourcing" style="height:50px;">
+              <img src="../assets/images/certifications/tra-logo.png" alt="TRA Certification" style="height:70px;">
+              <img src="../assets/images/certifications/tmb-logo.jfif" alt="TMB Certification" style="height:70px;">
             </div>
           </div>
         </div>
@@ -254,6 +295,7 @@ include '../includes/header.php';
   </div>
 </div>
 
+<!-- Avocado Modal -->
 <div class="modal fade" id="modalAvocado" tabindex="-1" aria-labelledby="modalAvocadoLabel" aria-hidden="true">
   <div class="modal-dialog modal-xl modal-dialog-centered">
     <div class="modal-content">
@@ -267,13 +309,28 @@ include '../includes/header.php';
             <div id="avocadoCarousel" class="carousel slide mb-3" data-bs-ride="carousel">
               <div class="carousel-inner">
                 <div class="carousel-item active">
-                  <img src="assets/images/products/avocado-trees.jpg" class="d-block w-100 rounded" alt="Avocado Orchard">
+                  <img src="../assets/images/products/avocado1.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Avocado Orchard">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/avocado-fruit.jpg" class="d-block w-100 rounded" alt="Hass Avocado">
+                  <img src="../assets/images/products/avocado2.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Hass Avocado">
                 </div>
                 <div class="carousel-item">
-                  <img src="assets/images/products/avocado-oil.jpg" class="d-block w-100 rounded" alt="Avocado Oil Processing">
+                  <img src="../assets/images/products/avocado3.jpg" style="height: 400px;"class="d-block w-100 rounded" alt="Avocado Processing">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/avocado4.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Avocado Processing">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/avocado5.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Avocado Processing">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/avocado-package1.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Avocado Processing">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/avocado-package2.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Avocado Processing">
+                </div>
+                <div class="carousel-item">
+                  <img src="../assets/images/products/avocado-package3.jpg" style="height: 400px;" class="d-block w-100 rounded" alt="Avocado Processing">
                 </div>
               </div>
               <button class="carousel-control-prev" type="button" data-bs-target="#avocadoCarousel" data-bs-slide="prev">
@@ -297,9 +354,10 @@ include '../includes/header.php';
             </ul>
             <div class="mt-4">
               <h6 class="mb-2">Certifications & Compliance</h6>
-              <img src="assets/images/certifications/tbs-logo.png" alt="TBS Certification" style="height:50px; margin-right:10px;">
-              <img src="assets/images/certifications/export-ready.png" alt="Export Compliance" style="height:50px; margin-right:10px;">
-              <img src="assets/images/certifications/sustainable-farming.png" alt="Sustainable Practices" style="height:50px;">
+              <img src="../assets/images/certifications/tra-logo.png" alt="TRA Certification" style="height:70px;">
+              <img src="../assets/images/certifications/e-kilimo-logo.png" alt="ekilimo Certification" style="height:70px;">
+              <img src="../assets/images/certifications/tphpa-logo.png" alt="TPHPA Certification" style="height:70px;">
+              <img src="../assets/images/certifications/brela-logo.png" alt="BRELA Certification" style="height:70px;">
             </div>
           </div>
         </div>

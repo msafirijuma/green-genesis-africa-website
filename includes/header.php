@@ -23,7 +23,7 @@
 <body>
 
   <!-- Navbar -->
-  <nav class="navbar navbar-border-bottom navbar-expand-lg navbar-dark bg-dark-green fixed-top px-4 py-2">
+  <nav class="navbar navbar-border-bottom navbar-expand-lg navbar-dark bg-dark-green fixed-top py-2 px-2">
       <a class="navbar-brand" href="/GGA website/index.php">
         <img src="/GGA website/assets/images/logo1.png" alt="Green Genesis Logo" width="90" height="auto">
         <span class="ms-1">GGA</span>

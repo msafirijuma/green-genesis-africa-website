@@ -22,7 +22,7 @@ include '../includes/header.php';
 <!-- Main Content -->
 <section class="py-5">
   <div class="container">
-    <div class="row g-5">
+    <div class="row g-5 mx-auto pt-2 pb-4">
       <!-- Innovation Focus -->
       <div class="col-lg-6" data-aos="fade-right">
         <div class="card border-0 shadow-lg h-100">
@@ -65,7 +65,7 @@ include '../includes/header.php';
     </div>
 
     <!-- Financial Strength -->
-    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
+    <div class="row mt-5 pt-4 pt-lg-5 mx-auto pb-3" data-aos="fade-up">
       <div class="col-12">
         <div class="card border-0 shadow-lg">
           <div class="card-header bg-success text-white text-center">
@@ -87,7 +87,7 @@ include '../includes/header.php';
     </div>
 
     <!-- Stats Counters Section -->
-    <div class="row text-center mt-5 pt-4 pt-lg-5" data-aos="zoom-in">
+    <div class="row text-center mt-5 pt-4 pt-lg-5 mx-auto" data-aos="zoom-in">
       <div class="col-md-3 mb-4">
         <div class="p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold counter" data-target="150">0</h3>

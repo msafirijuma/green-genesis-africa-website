@@ -10,9 +10,9 @@ $configSiteName = $config['site_name'];
   <div id="homeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="6000">
     <div class="carousel-inner">
 
-      <!-- Slide 1: women in tobacco field -->
+      <!-- Slide 1: Women in tobacco field -->
       <div class="carousel-item active">
-        <img src="assets/images/products/IMG-20260202-WA0031.jpg" class="d-block w-100" alt="Women farmers working in tobacco field Tanzania">
+        <img src="assets/images/hero/tob.jpg" class="d-block w-100" style="height: 80vh;" alt="Women farmers working in tobacco field Tanzania">
         <div class="carousel-caption d-flex flex-column justify-content-center align-items-center text-center" data-aos="fade-up" data-aos-duration="1000">
           <h1 class="display-4 fw-bold text-white text-shadow"><?php echo $configSiteName; ?></h1>
           <p class="lead text-white text-shadow">Sustainable Agribusiness - Empowering Communities, Growing Tanzania</p>
@@ -20,29 +20,29 @@ $configSiteName = $config['site_name'];
         </div>
       </div>
 
-      <!-- Slide 2: Avocado plantation -->
+      <!-- Slide 2: Crops plantation -->
       <div class="carousel-item">
-        <img src="assets/images/products/IMG-20260202-WA0036.jpg" class="d-block w-100" alt="Avocado plantation in Tanzania">
+        <img src="assets/images/hero/processing2.jpg" class="d-block w-100" style="height: 80vh;" alt="Avocado plantation in Tanzania">
         <div class="carousel-caption d-flex flex-column justify-content-center align-items-center text-center" data-aos="fade-up" data-aos-duration="1000">
           <h2 class="display-5 fw-bold text-white text-shadow">Diverse High-Quality Products</h2>
-          <p class="lead text-white text-shadow">Tobacco, Maize, Avocado (Hass & Fuerte), Livestock - For Local and Export Markets</p>
+          <p class="lead text-white text-shadow">Tobacco, Maize, Perishable goods(Avocados), Livestock - For Local and Export Markets</p>
           <a href="pages/products.php" class="btn btn-lg btn-outline-light mt-3">Explore Products</a>
         </div>
       </div>
 
-      <!-- Slide 3: Maize field sustainable -->
+      <!-- Slide 3: Crops field sustainable -->
       <div class="carousel-item">
-        <img src="assets/images/maize.jfif" class="d-block w-100" alt="Sustainable maize farming in Tanzania">
+        <img src="assets/images/products/farming-practices5.jpg" class="d-block w-100" style="height: 80vh;" alt="Sustainable crops farming in Tanzania">
         <div class="carousel-caption d-flex flex-column justify-content-center align-items-center text-center" data-aos="fade-up" data-aos-duration="1000">
           <h2 class="display-5 fw-bold text-white text-shadow">Sustainable Farming Practices</h2>
           <p class="lead text-white text-shadow">Eco-friendly, Water Conservation, Soil Health - For Long-term Productivity</p>
-          <a href="pages/sustainable.php" class="btn btn-lg btn-primary mt-3">Learn More</a>
+          <a href="pages/quality-sustainability.php" class="btn btn-lg btn-primary mt-3">Learn More</a>
         </div>
       </div>
 
-      <!-- Slide 4: Hands with plant (community unity) -->
+      <!-- Slide 4: Community -->
       <div class="carousel-item">
-        <img src="assets/images/products/IMG-20260202-WA0022.jpg" class="d-block w-100" alt="Community hands holding seedling">
+        <img src="assets/images/hero/avocado3.jpg" class="d-block w-100" style="height: 80vh;" alt="Community hands holding seedling">
         <div class="carousel-caption d-flex flex-column justify-content-center align-items-center text-center" data-aos="fade-up" data-aos-duration="1000">
           <h2 class="display-5 fw-bold text-white text-shadow">Together We Grow</h2>
           <p class="lead text-white text-shadow">Partnering with Farmers Groups, Cooperatives & Processors for Sustainable Impact</p>
@@ -79,7 +79,7 @@ $configSiteName = $config['site_name'];
   <div class="container text-center">
     <h2 class="mb-4">Welcome to <?php echo $configSiteName; ?></h2>
     <p class="lead mb-5">A growing agribusiness committed to sustainable production, trading, and supply of high-quality products across Tanzania and beyond.</p>
-    <div class="row">
+    <div class="row justify-content-center mx-auto">
       <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
         <div class="card h-100 border-0 shadow-sm">
           <div class="card-body">
@@ -94,7 +94,7 @@ $configSiteName = $config['site_name'];
           <div class="card-body">
             <i class="fas fa-globe-africa fa-3x text-success mb-3"></i>
             <h5>Wide Network</h5>
-            <p>Sourcing from multiple regions: Tabora, Mbeya, Arusha, and more.</p>
+            <p>Sourcing from multiple regions: Tabora, Mbeya, Songwe, Sumbawanga, Songea,  Arusha, and more.</p>
           </div>
         </div>
       </div>
@@ -113,12 +113,11 @@ $configSiteName = $config['site_name'];
 </section>
 
 <!-- Google Maps Location -->
-<section class="py-5 bg-white" id="location-map" data-aos="fade-up" data-aos-duration="800">
+<section class="py-5 pt-4 bg-white" id="location-map" data-aos="fade-up" data-aos-duration="800">
   <div class="container">
     <h2 class="text-center mb-4">Our Operations in Tanzania</h2>
     <p class="text-center lead mb-4">Headquartered in Dar es Salaam, with farmland in Tabora & Urambo, and sourcing across regions like Mbeya, Njombe, Arusha, and more.</p>
-    
-    <div class="ratio ratio-21x9 shadow-lg rounded overflow-hidden">
+    <div class="ratio ratio-21x9 shadow-lg rounded overflow-hidden px-5">
       <iframe 
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.000000000000!2d39.283000000000!3d-6.800000000000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b5c6b6b6b6b%3A0x1234567890abcdef!2sDar%20es%20Salaam%2C%20Tanzania!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus" 
         width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
@@ -138,6 +137,196 @@ $configSiteName = $config['site_name'];
     </div>
   </div>
 </section>
+
+<!-- Zones Map  -->
+<section class="pt-4 pb-5 bg-white" id="operations-map" data-aos="fade-up">
+  <div class="container text-center">
+    <h2 class="mb-4">Our Sourcing Network Across Tanzania</h2>
+    <p class="lead mb-4">Our network spans multiple zones for reliable supply of maize, avocado, tobacco, livestock, and more.</p>
+
+    <!-- Simple Zone Cards -->
+    <div class="row g-4 justify-content-center mx-auto py-4 px-2 shadow-sm rounded">
+      <!-- Northern Zone -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card zone-card border-0 shadow-lg text-center h-100">
+          <div class="card-body py-5">
+            <h4 class="text-success">Northern Zone</h4>
+            <p class="text-muted">Kilimanjaro, Arusha & Manyara area</p>
+          </div>
+          <div class="card-footer bg-success text-white" data-bs-toggle="modal" data-bs-target="#modalNorthernZone" style="cursor: pointer;">
+            <i class="fas fa-info-circle me-2"></i>
+            <small class="text-white">Click to view sourcing regions</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coastal Zone -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card zone-card border-0 shadow-lg text-center h-100">
+          <div class="card-body py-5">
+            <h4 class="text-success">Coastal Zone</h4>
+            <p class="text-muted">Tanga, Pwani, Mtwara and Lindi</p>
+          </div>
+          <div class="card-footer bg-success text-white" data-bs-toggle="modal" data-bs-target="#modalCoastalZone" style="cursor: pointer;">
+            <i class="fas fa-info-circle me-2"></i>
+            <small class="text-white">Click to view sourcing regions</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Central Zone -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card zone-card border-0 shadow-lg text-center h-100">
+          <div class="card-body py-5">
+            <h4 class="text-success">Central Zone</h4>
+            <p class="text-muted">Dodoma, Singida and Tabora</p>
+          </div>
+          <div class="card-footer bg-success text-white" data-bs-toggle="modal" data-bs-target="#modalCentralZone" style="cursor: pointer;">
+            <i class="fas fa-info-circle me-2"></i>
+            <small class="text-white">Click to view sourcing regions</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- Southern Highland Zone -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card zone-card border-0 shadow-lg text-center h-100">
+          <div class="card-body py-5">
+            <h4 class="text-success">Southern Highland Zone</h4>
+            <p class="text-muted">Mbeya, Songwe, Sumbawanga, Songea and Njombe</p>
+          </div>
+          <div class="card-footer bg-success text-white" data-bs-toggle="modal" data-bs-target="#modalSouthernZone" style="cursor: pointer;">
+            <i class="fas fa-info-circle me-2"></i>
+            <small class="text-white">Click to view sourcing regions</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal for Northern Zone -->
+<div class="modal fade" id="modalNorthernZone" tabindex="-1" aria-labelledby="modalNorthernZoneLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="modalNorthernZoneLabel">Northern Zone</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="lead">Key sourcing regions in the Northern Zone:</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Kilimanjaro</li>
+          <li class="list-group-item">Arusha</li>
+          <li class="list-group-item">Manyara</li>
+        </ul>
+        <p class="mt-4">This zone supports our avocado and livestock sourcing.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Coastal Zone -->
+<div class="modal fade" id="modalCoastalZone" tabindex="-1" aria-labelledby="modalCoastalZoneLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="modalCoastalZoneLabel">Coastal Zone</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="lead">Key sourcing regions in the Coastal Zone:</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Tanga</li>
+          <li class="list-group-item">Pwani</li>
+          <li class="list-group-item">Mtwara</li>
+          <li class="list-group-item">Lindi</li>
+        </ul>
+        <p class="mt-4">This zone supports our avocado and livestock sourcing.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Central Zone -->
+<div class="modal fade" id="modalCentralZone" tabindex="-1" aria-labelledby="modalCentralZoneLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="modalCentralZoneLabel">Central Zone</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="lead">Key sourcing regions in the Central Zone:</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Dodoma</li>
+          <li class="list-group-item">Singida</li>
+          <li class="list-group-item">Tabora</li>
+        </ul>
+        <p class="mt-4">This zone is a major contributor to our maize, tobacco, and livestock supply chains.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Central Zone -->
+<div class="modal fade" id="modalCentralZone" tabindex="-1" aria-labelledby="modalCentralZoneLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="modalCentralZoneLabel">Central Zone</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="lead">Key sourcing regions in the Central Zone:</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Dodoma</li>
+          <li class="list-group-item">Singida</li>
+          <li class="list-group-item">Tabora</li>
+        </ul>
+        <p class="mt-4">This zone is a major contributor to our maize, tobacco, and livestock supply chains.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Modal for Southern Zone -->
+<div class="modal fade" id="modalSouthernZone" tabindex="-1" aria-labelledby="modalSouthernZoneLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered modal-lg">
+    <div class="modal-content">
+      <div class="modal-header bg-success text-white">
+        <h5 class="modal-title" id="modalSouthernZoneLabel">Southern Zone</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="lead">Key sourcing regions in the Southern Zone:</p>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">Mbeya</li>
+          <li class="list-group-item">Songwe</li>
+          <li class="list-group-item">Sumbawanga</li>
+          <li class="list-group-item">Songea</li>
+          <li class="list-group-item">Njombe</li>
+        </ul>
+        <p class="mt-4">This zone is a major contributor to our maize, avocado, and livestock supply chains.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- Testimonials Carousel -->
 <section class="py-5 bg-success text-white" id="testimonials" data-aos="fade-up">
@@ -199,11 +388,11 @@ $configSiteName = $config['site_name'];
 </section>
 
 <!-- Team Section -->
-<section class="py-5 bg-light" data-aos="fade-up">
+<section class="pb-5 pt-2 bg-light" data-aos="fade-up">
   <div class="container">
     <h2 class="text-center mb-5">Meet Our Dedicated Team</h2>
     <p class="text-center lead mb-5">Driving innovation, quality, and sustainability in Tanzanian agriculture.</p>
-    <div class="row justify-content-center">
+    <div class="row justify-content-center mx-auto">
       <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-left" data-aos-delay="100">
         <div class="card text-center border-1 shadow-sm">
           <img src="assets/images/team/joseph-sama.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="Joseph H Sama" style="width:150px;height:150px;object-fit:cover;">
@@ -211,6 +400,11 @@ $configSiteName = $config['site_name'];
             <h5>Joseph H Sama</h5>
             <p class="text-muted">Director</p>
             <p>Strategic management, business development, operations oversight.</p>
+          </div>
+          <div class="card-footer bg-success text-white">
+            <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
+            <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
+            <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
           </div>
         </div>
       </div>
@@ -220,7 +414,12 @@ $configSiteName = $config['site_name'];
           <div class="card-body">
             <h5>Eugenia Antony</h5>
             <p class="text-muted">Operation & Quality Assurance Manager</p>
-            <p>Ensures product quality through inspections and audits.</p>
+            <p>Eugenia ensures product quality through inspections and audits.</p>
+          </div>
+          <div class="card-footer bg-success text-white">
+            <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
+            <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
+            <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
           </div>
         </div>
       </div>
@@ -230,7 +429,12 @@ $configSiteName = $config['site_name'];
           <div class="card-body">
             <h5>Anita Mtalemwa</h5>
             <p class="text-muted">Operation & Quality Assurance Manager</p>
-            <p>Ensures product quality through inspections and audits.</p>
+            <p>Anitha ensures product quality through inspections and audits.</p>
+          </div>
+          <div class="card-footer bg-success text-white">
+            <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
+            <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
+            <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
           </div>
         </div>
       </div>
@@ -241,5 +445,5 @@ $configSiteName = $config['site_name'];
   </div>
 </section>
 
-<?php include 'includes/footer1.php'; ?>
+<?php include 'includes/footer.php'; ?>
 <script src="assets/js/script.js"></script>

@@ -14,7 +14,7 @@ include '../includes/header.php';
 <!-- Main Content -->
 <section class="py-5">
   <div class="container">
-    <div class="row align-items-center g-5">
+    <div class="row align-items-start mx-auto g-5">
       <div class="col-lg-6" data-aos="fade-right">
         <h2 class="mb-4">About Us</h2>
         <p>Green Genesis Africa Limited is a growing agribusiness company based in Tanzania, engaged in agricultural production, trading, and supply for both domestic and export markets. The company manages approximately 150 hectares of farmland located in Tabora and Urambo, primarily dedicated to tobacco production, alongside maize, avocado, and livestock value chains.</p>
@@ -24,65 +24,55 @@ include '../includes/header.php';
           <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Avocado sourced from Njombe, Mbeya, Kagera (Ngara), and Songwe Regions (Hass, Fuerte, local varieties for oil processing)</li>
           <li><i class="fas fa-check-circle text-success me-2"></i>Livestock (cattle, goats, sheep) sourced from Manyara, Arusha, and Shinyanga Regions</li>
         </ul>
-        <p class="mt-4">We focus on commercial-scale operations, quality assurance, efficient supply chain management, value addition, export expansion, and strategic partnerships to enhance profitability and reduce risks.</p>
+        <p class="mt-3">We focus on commercial-scale operations, quality assurance, efficient supply chain management, value addition, export expansion, and strategic partnerships to enhance profitability and reduce risks.</p>
       </div>
 
       <div class="col-lg-6" data-aos="fade-left">
         <div class="ratio ratio-4x3 shadow-lg rounded overflow-hidden">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.0!2d32.8333!3d-5.0167!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b5c6b6b6b6b%3A0x...!2sTabora%2C%20Tanzania!5e0!3m2!1sen!2sus!4v..." width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254393.1560267189!2d32.61354022554511!3d-4.957439966420304!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19b6bf81c36985eb%3A0xec64a9263269d68e!2sNtalikwa!5e0!3m2!1sen!2stz!4v1770735311788!5m2!1sen!2stz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
         <p class="text-center mt-3 small text-muted">Primary farmland in Tabora and Urambo, with sourcing across Tanzania</p>
       </div>
     </div>
 
-    <!-- Simple Responsive Timeline with Clickable Modals -->
-    <div class="row mt-5" data-aos="fade-up">
+    <!-- Responsive Timeline -->
+    <div class="row mt-5 mx-auto" data-aos="fade-up">
       <div class="col-12">
-        <h2 class="text-center mb-5">Our Journey: Company History</h2>
-
-        <div class="timeline-simple position-relative py-5">
+        <h2 class="text-center mb-2">Our Journey: Company History</h2>
+        <div class="timeline-simple position-relative py-5 px-2">
           <!-- Timeline Items -->
           <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="100">
-            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2020">
+            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2024">
               <i class="fas fa-seedling fa-2x text-white"></i>
             </div>
-            <h4 class="mb-2">2020</h4>
+            <h4 class="mb-2">2024</h4>
             <p class="text-muted">Founded in Dar es Salaam with a vision for sustainable agriculture and environmental conservation.</p>
           </div>
 
           <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="200">
-            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2021">
+            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2025">
               <i class="fas fa-tractor fa-2x text-white"></i>
             </div>
-            <h4 class="mb-2">2021-2022</h4>
+            <h4 class="mb-2">2025</h4>
             <p class="text-muted">Acquired and developed 150 hectares in Tabora & Urambo for tobacco, maize, avocado, and livestock production.</p>
           </div>
-
           <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="300">
-            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2023">
+            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2026">
               <i class="fas fa-handshake fa-2x text-white"></i>
             </div>
-            <h4 class="mb-2">2023</h4>
-            <p class="text-muted">Established strong sourcing network across key regions: Songwe, Mbeya, Arusha, Shinyanga, and more.</p>
-          </div>
-
-          <div class="timeline-item text-center" data-aos="fade-up" data-aos-delay="400">
-            <div class="timeline-dot bg-success rounded-circle mx-auto mb-3" style="width:70px;height:70px;line-height:70px;" data-bs-toggle="modal" data-bs-target="#modal2024">
-              <i class="fas fa-leaf fa-2x text-white"></i>
-            </div>
-            <h4 class="mb-2">2024+</h4>
-            <p class="text-muted">Expanded partnerships, innovation, value addition, reforestation, and green job creation for long-term sustainability.</p>
+            <h4 class="mb-2">2026+</h4>
+            <p class="text-muted">Established strong sourcing network across key regions: Songwe, Mbeya, Arusha, Shinyanga, and more. Expanded partnerships, innovation, value addition, reforestation, and green job creation for long-term sustainability.</p>
           </div>
         </div>
       </div>
     </div>
 
     <!-- Modals (with images if you have them) -->
-    <div class="modal fade" id="modal2020" tabindex="-1" aria-labelledby="modal2020Label" aria-hidden="true">
+    <div class="modal fade" id="modal2024" tabindex="-1" aria-labelledby="modal2024Label" aria-hidden="true">
       <div class="modal-dialog modal-lg modal-dialog-centered">
         <div class="modal-content">
           <div class="modal-header">
-            <h5 class="modal-title" id="modal2020Label">2020: Founding of Green Genesis</h5>
+            <h5 class="modal-title" id="modal2024Label">2024: Founding of Green Genesis</h5>
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
           <div class="modal-body">
@@ -101,7 +91,7 @@ include '../includes/header.php';
     <!-- Repeat modals for other years (2021, 2023, 2024) with similar structure -->
 
     <!-- CTA -->
-    <div class="text-center mt-5" data-aos="zoom-in">
+    <div class="text-center" data-aos="zoom-in">
       <a href="../pages/contact.php" class="btn btn-success btn-lg">Partner With Us Today</a>
     </div>
   </div>

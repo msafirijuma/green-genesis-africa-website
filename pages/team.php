@@ -22,7 +22,7 @@ include '../includes/header.php';
 <!-- Team Members Grid -->
 <section class="pt-3 pb-4">
   <div class="container">
-    <div class="row g-4 justify-content-center">
+    <div class="row g-4 justify-content-center mx-auto">
       <!-- Joseph H Sama -->
       <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
         <div class="card border-0 shadow-lg text-center h-100">

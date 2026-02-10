@@ -8,11 +8,20 @@ if ($_SERVER["REQUEST_METHOD"] !== "POST" || !isset($_POST['csrf_token']) || $_P
 }
 
 // Sanitize inputs
-$name = htmlspecialchars(trim($_POST['name'] ?? ''), ENT_QUOTES, 'UTF-8');
-$email = filter_var(trim($_POST['email'] ?? ''), FILTER_SANITIZE_EMAIL);
-$phone = htmlspecialchars(trim($_POST['phone'] ?? ''), ENT_QUOTES, 'UTF-8');
-$product = htmlspecialchars(trim($_POST['product'] ?? ''), ENT_QUOTES, 'UTF-8');
-$message = htmlspecialchars(trim($_POST['message'] ?? ''), ENT_QUOTES, 'UTF-8');
+
+// sanitize and validate inputs with testData function
+function testData($data) {
+    $data = trim($data);
+    $data = stripslashes($data);
+    $data = htmlspecialchars($data, ENT_QUOTES, 'UTF-8');
+    return $data;
+}
+
+$name = testData($_POST['name'] ?? '');
+$email = filter_var(testData($_POST['email'] ?? ''), FILTER_SANITIZE_EMAIL);
+$phone = testData($_POST['phone'] ?? '');
+$product = testData($_POST['product'] ?? '');
+$message = testData($_POST['message'] ?? '');
 
 // Honeypot check
 if (!empty($_POST['website_url'])) {

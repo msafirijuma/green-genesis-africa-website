@@ -12,6 +12,7 @@ include '../includes/header.php';
 
 <!-- Floating WhatsApp Button with Animation -->
 <a href="https://wa.me/255655722241" 
+    title="Open WhatsApp Chat"
     target="_blank" 
     class="whatsapp-float position-fixed bottom-50 end-0 m-4 btn btn-success btn-md rounded-circle shadow-md d-flex align-items-center justify-content-center" 
     style="z-index: 9999; width:65px; height:65px; font-size:2.0rem; animation: pulse 2s infinite;">
@@ -29,7 +30,7 @@ include '../includes/header.php';
 <!-- Contact Content -->
 <section class="py-5">
   <div class="container">
-    <div class="row g-5">
+    <div class="row g-5 mx-auto">
       <!-- Contact Form -->
       <div class="col-lg-6" data-aos="fade-right">
         <div class="card border-0 shadow-lg">
@@ -38,12 +39,14 @@ include '../includes/header.php';
           </div>
           <div class="card-body">
             <?php if (isset($_GET['status'])): ?>
-              <div class="alert <?php echo $_GET['status'] === 'success' ? 'alert-success' : 'alert-danger'; ?>">
+              <!-- alert with close button -->
+              <div class="alert alert-<?php echo $_GET['status'] === 'success' ? 'success' : 'danger'; ?> alert-dismissible fade show" role="alert">
                 <?php 
                   if ($_GET['status'] === 'success') echo "Message sent successfully! We'll get back to you soon.";
                   elseif ($_GET['status'] === 'error') echo "There was an error sending your message. Please try again or contact us directly.";
                   elseif ($_GET['status'] === 'invalid') echo "Invalid request. Please fill the form correctly.";
                 ?>
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
               </div>
             <?php endif; ?>
 
@@ -99,7 +102,7 @@ include '../includes/header.php';
       </div>
 
       <!-- Contact Details & Map -->
-      <div class="col-lg-6" data-aos="fade-left">
+      <div class="col-lg-6 pt-2 pb-4" data-aos="fade-left">
         <div class="card border-0 shadow-lg h-100">
           <div class="card-body">
             <h3 class="text-success mb-4">Our Contact Details</h3>
@@ -134,7 +137,7 @@ include '../includes/header.php';
 
             <h5 class="text-success mb-3">Find Us</h5>
             <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
-              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.0!2d39.283!3d-6.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b5c6b6b6b6b%3A0x...!2sDar%20es%20Salaam%2C%20Tanzania!5e0!3m2!1sen!2sus!4v..." width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31693.132833751697!2d39.24735081083983!3d-6.8133731999999965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b1901e28bc7%3A0x2917b99eeb36e7bc!2sSeifee%20Mansion!5e0!3m2!1sen!2stz!4v1770733080356!5m2!1sen!2stz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
         </div>
@@ -142,6 +145,8 @@ include '../includes/header.php';
     </div>
   </div>
 </section>
+
+
 
 <?php include '../includes/footer.php'; ?>
 
@@ -195,3 +200,4 @@ document.getElementById('contactForm').addEventListener('submit', function(e) {
   }
 });
 </script>
+<script src="../assets/js/script.js"></script>

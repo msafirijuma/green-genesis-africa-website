@@ -16,7 +16,7 @@ include '../includes/header.php';
   <div class="container">
     <p class="text-center lead mb-5">Green Genesis Africa LTD has established a robust market presence and a wide network of strategic partners, ensuring reliable supply, quality products, and sustainable growth for all stakeholders.</p>
 
-    <div class="row g-5">
+    <div class="row g-5 mx-auto pt-2 pb-4">
       <!-- Market Presence -->
       <div class="col-lg-6" data-aos="fade-right">
         <div class="card border-0 shadow-lg h-100">
@@ -54,10 +54,10 @@ include '../includes/header.php';
     </div>
 
     <!-- Core Services -->
-    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
+    <div class="row mt-5 pt-4 pt-lg-5 mx-auto pb-4 mx-auto" data-aos="fade-up">
       <div class="col-12">
         <h3 class="text-center mb-4">Core Services Supporting Our Market Reach</h3>
-        <div class="row g-4 text-center">
+        <div class="row g-4 text-center mx-auto pb-4">
           <div class="col-md-4">
             <div class="p-4 bg-white shadow rounded">
               <i class="fas fa-truck fa-4x text-success mb-3"></i>
@@ -84,7 +84,7 @@ include '../includes/header.php';
     </div>
 
     <!-- Export Markets Details -->
-    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
+    <div class="row pt-3 pb-4 pt-lg-5 mx-auto" data-aos="fade-up">
       <div class="col-12">
         <h3 class="text-center mb-4">Export Markets & Expansion</h3>
         <div class="card border-0 shadow-lg">
@@ -103,7 +103,7 @@ include '../includes/header.php';
     </div>
 
     <!--Testimonials Section (Carousel) -->
-    <div class="row mt-5 pt-4 pt-lg-5" data-aos="fade-up">
+    <div class="row mt-5 pt-4 pt-lg-5 mx-auto pb-4" data-aos="fade-up">
       <div class="col-12">
         <h3 class="text-center mb-4">What Our Partners Say</h3>
         <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
@@ -111,19 +111,19 @@ include '../includes/header.php';
             <div class="carousel-item active">
               <div class="text-center px-5 py-4 bg-white shadow rounded">
                 <p class="lead fst-italic">"Green Genesis has opened new export opportunities for our cooperative. Their quality and reliability have strengthened our position in international markets."</p>
-                <p class="fw-bold mt-3">– Farmers Group Leader, Songwe Region</p>
+                <p class="fw-bold mt-3">- Farmers Group Leader, Songwe Region</p>
               </div>
             </div>
             <div class="carousel-item">
               <div class="text-center px-5 py-4 bg-white shadow rounded">
                 <p class="lead fst-italic">"Partnering with Green Genesis has ensured consistent supply of raw materials for our processing plant. Their traceability and standards are unmatched."</p>
-                <p class="fw-bold mt-3">– Food Processor, Dar es Salaam</p>
+                <p class="fw-bold mt-3">- Food Processor, Dar es Salaam</p>
               </div>
             </div>
             <div class="carousel-item">
               <div class="text-center px-5 py-4 bg-white shadow rounded">
                 <p class="lead fst-italic">"Their commitment to fair partnerships and sustainability has transformed our farming community. We now have stable markets and better income."</p>
-                <p class="fw-bold mt-3">– Smallholder Farmer, Mbeya Region</p>
+                <p class="fw-bold mt-3">- Smallholder Farmer, Mbeya Region</p>
               </div>
             </div>
           </div>
@@ -138,7 +138,7 @@ include '../includes/header.php';
     </div>
 
     <!-- Final Market Stats -->
-    <div class="row text-center mt-5 pt-3 pt-lg-4" data-aos="zoom-in">
+    <div class="row text-center mt-5 pt-3 pt-lg-4 mx-auto pb-4" data-aos="zoom-in">
       <div class="col-md-3 mb-4">
         <div class="p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold">Multiple</h3>

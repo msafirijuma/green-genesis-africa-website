@@ -2,6 +2,7 @@
 padding: 0;
 margin: 0;
 box-sizing: border-box;
+max-width: 100%;
 list-style-type: none;
 text-decoration: none;
 }
@@ -34,13 +35,33 @@ text-decoration: none;
 }
 
 html {
-    scroll-behavior: smooth;
+scroll-behavior: smooth;
 }
 
 body {
 font-family: var(--bs-font-sans-serif);
 background-color: #f8f9fa;
 color: #212529;
+}
+
+html, body {
+overflow-x: hidden !important;
+width: 100%;
+margin: 0;
+padding: 0;
+}
+
+
+/* Preventing disturbing horizontal scrolling */
+.container-fluid, .container, .row, .col, .card, img, iframe, .position-fixed {
+  overflow-x: hidden !important;
+}
+
+/* WhatsApp btn */
+.whatsapp-float {
+  right: 16px !important;
+  bottom: 16px !important;
+  margin: 0 !important;
 }
 
 /* Dark green for navbar/footer */
@@ -58,7 +79,14 @@ height: 80vh;
 min-height: 500px;
 }
 
+.container, .row, .card {
+  max-width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
 .carousel-item img {
+max-width: 100%;
 object-fit: cover;
 height: 10%;
 }
