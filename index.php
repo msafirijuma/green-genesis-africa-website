@@ -117,13 +117,11 @@ $configSiteName = $config['site_name'];
   <div class="container">
     <h2 class="text-center mb-4">Our Operations in Tanzania</h2>
     <p class="text-center lead mb-4">Headquartered in Dar es Salaam, with farmland in Tabora & Urambo, and sourcing across regions like Mbeya, Njombe, Arusha, and more.</p>
-    <div class="ratio ratio-21x9 shadow-lg rounded overflow-hidden px-5">
-      <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3963.000000000000!2d39.283000000000!3d-6.800000000000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b5c6b6b6b6b%3A0x1234567890abcdef!2sDar%20es%20Salaam%2C%20Tanzania!5e0!3m2!1sen!2sus!4v1690000000000!5m2!1sen!2sus" 
-        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31693.132833751697!2d39.24735081083983!3d-6.8133731999999965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b1901e28bc7%3A0x2917b99eeb36e7bc!2sSeifee%20Mansion!5e0!3m2!1sen!2stz!4v1770733080356!5m2!1sen!2stz" 
+        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
       </iframe>
     </div>
-
     <p class="text-center mt-3 small text-muted">
       Approximate base in Dar es Salaam. Explore our sourcing regions on the map.
     </p>
