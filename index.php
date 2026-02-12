@@ -32,7 +32,7 @@ $configSiteName = $config['site_name'];
 
       <!-- Slide 3: Crops field sustainable -->
       <div class="carousel-item">
-        <img src="assets/images/products/farming-practices5.jpg" class="d-block w-100" style="height: 80vh;" alt="Sustainable crops farming in Tanzania">
+        <img src="assets/images/products/farming-practices10.jpg" class="d-block w-100" style="height: 80vh;" alt="Sustainable crops farming in Tanzania">
         <div class="carousel-caption d-flex flex-column justify-content-center align-items-center text-center" data-aos="fade-up" data-aos-duration="1000">
           <h2 class="display-5 fw-bold text-white text-shadow">Sustainable Farming Practices</h2>
           <p class="lead text-white text-shadow">Eco-friendly, Water Conservation, Soil Health - For Long-term Productivity</p>
@@ -49,7 +49,6 @@ $configSiteName = $config['site_name'];
           <a href="pages/contact.php" class="btn btn-lg btn-primary mt-3">Partner With Us</a>
         </div>
       </div>
-
     </div>
 
     <!-- Carousel Controls -->
