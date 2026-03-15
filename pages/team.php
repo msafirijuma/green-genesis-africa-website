@@ -22,7 +22,7 @@ include '../includes/header.php';
 <!-- Team Members Grid -->
 <section class="pt-3 pb-4">
   <div class="container">
-    <div class="row g-4 justify-content-center mx-auto">
+    <div class="row g-4 justify-content-center mx-auto pb-4">
       <!-- Joseph H Sama -->
       <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
         <div class="card border-0 shadow-lg text-center h-100">
@@ -32,11 +32,11 @@ include '../includes/header.php';
             <p class="card-subtitle mb-3 text-muted">Director</p>
             <p class="card-text">Joseph is a visionary leader with a relentless drive to shape the future of Tanzanian agriculture. Joseph steers the company with strategic foresight, turning bold ideas into impactful reality while fostering partnerships that uplift entire communities.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
               <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
               <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
               <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
 
@@ -49,11 +49,11 @@ include '../includes/header.php';
             <p class="card-subtitle mb-3 text-muted">Operation & Quality Assurance Manager</p>
             <p class="card-text">Eugenia is the guardian of excellence - her sharp eye and careful approach ensure every product leaving our farms meets the highest standards. She thrives on turning challenges into opportunities for quality improvement.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
               <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
               <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
               <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
 
@@ -66,11 +66,11 @@ include '../includes/header.php';
             <p class="card-subtitle mb-3 text-muted">Finance & Administration Officer</p>
             <p class="card-text">Edyna keeps everything running smoothly behind the scenes with precision and care. Her financial expertise and organizational skills empower the team to focus on what matters most – growing a sustainable future.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
               <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
               <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
               <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
 
@@ -83,11 +83,11 @@ include '../includes/header.php';
             <p class="card-subtitle mb-3 text-muted">Sales and Marketing Manager</p>
             <p class="card-text">Anitha is the bridge between our farms and the world - with energy and insight, she builds lasting relationships and opens new markets, ensuring our products reach those who value quality and sustainability.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
               <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
               <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
               <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
 
@@ -100,11 +100,11 @@ include '../includes/header.php';
             <p class="card-subtitle mb-3 text-muted">Farm Manager</p>
             <p class="card-text">John lives and breathes the land - with hands-on expertise and a love for sustainable farming, he turns soil into abundance while mentoring farmers and protecting the environment for generations to come.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
               <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
               <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
               <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
     </div>

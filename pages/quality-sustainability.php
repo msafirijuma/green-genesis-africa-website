@@ -67,22 +67,22 @@ include '../includes/header.php';
       </div>
     </div>
 
-    <!-- Stats Section (kama zipo au plausible from profile) -->
-    <div class="row text-center mt-5" data-aos="zoom-in">
+    <!-- Stats Section -->
+    <div class="row text-center mt-5 mx-auto" data-aos="zoom-in">
       <div class="col-md-4 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold">100%</h3>
           <p class="lead">Compliance with Regulations</p>
         </div>
       </div>
       <div class="col-md-4 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold">Regular</h3>
           <p class="lead">Audits & Inspections</p>
         </div>
       </div>
       <div class="col-md-4 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold">Full</h3>
           <p class="lead">Traceability Systems</p>
         </div>

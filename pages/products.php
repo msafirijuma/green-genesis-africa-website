@@ -19,7 +19,7 @@ include '../includes/header.php';
     <div class="row g-4 mx-auto pt-2 pb-4">
       <!-- Tobacco -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
-        <div class="card h-100 border-0 shadow-lg text-center">
+        <div class="card h-100 shadow-lg text-center">
           <img src="../assets/images/products/tob.jpg" class="card-img-top" alt="Tobacco Field" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Tobacco</h5>
@@ -31,7 +31,7 @@ include '../includes/header.php';
 
       <!-- Maize -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
-        <div class="card h-100 border-0 shadow-lg text-center">
+        <div class="card h-100 shadow-lg text-center">
           <img src="../assets/images/products/IMG-20260202-WA0059.jpg" class="card-img-top" alt="Maize Field" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Maize</h5>
@@ -43,7 +43,7 @@ include '../includes/header.php';
 
       <!-- Livestock -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
-        <div class="card h-100 border-0 shadow-lg text-center">
+        <div class="card h-100 shadow-lg text-center">
           <img src="../assets/images/products/livestock-banner.jpg" class="card-img-top" alt="Livestock Herd" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Livestock</h5>
@@ -55,7 +55,7 @@ include '../includes/header.php';
 
       <!-- Avocado -->
       <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
-        <div class="card h-100 border-0 shadow-lg text-center">
+        <div class="card h-100 shadow-lg text-center">
           <img src="../assets/images/products/avocado1.jpg" class="card-img-top" alt="Avocado Orchard" style="height:180px; object-fit:cover;">
           <div class="card-body">
             <h5 class="card-title">Avocado</h5>

@@ -1,15 +1,7 @@
 <?php
 session_start();
 
-
-if ($_SERVER["REQUEST_METHOD"] !== "POST" || !isset($_POST['csrf_token']) || $_POST['csrf_token'] !== $_SESSION['csrf_token']) {
-    header("Location: pages/contact.php?status=invalid");
-    exit();
-}
-
-// Sanitize inputs
-
-// sanitize and validate inputs with testData function
+// ==================== TEST DATA FUNCTION ====================
 function testData($data) {
     $data = trim($data);
     $data = stripslashes($data);
@@ -17,38 +9,83 @@ function testData($data) {
     return $data;
 }
 
-$name = testData($_POST['name'] ?? '');
-$email = filter_var(testData($_POST['email'] ?? ''), FILTER_SANITIZE_EMAIL);
-$phone = testData($_POST['phone'] ?? '');
-$product = testData($_POST['product'] ?? '');
-$message = testData($_POST['message'] ?? '');
+// ==================== SECURITY CHECKS ====================
+if (!isset($_POST['csrf_token']) || $_POST['csrf_token'] !== $_SESSION['csrf_token']) {
+    header("Location: pages/contact.php?status=invalid");
+    exit;
+}
 
 // Honeypot check
 if (!empty($_POST['website_url'])) {
-    // Detected as bot submission
-    header("Location: pages/contact.php?status=invalid");
-    exit();
+    header("Location: pages/contact.php?status=invalid"); // Bot detected
+    exit;
 }
 
-// Server-side validation
-if (empty($name) || strlen($name) < 2 || strlen($name) > 100 ||
-    !filter_var($email, FILTER_VALIDATE_EMAIL) ||
-    empty($phone) || !preg_match('/^\+?[0-9]{9,15}$/', $phone) ||
-    empty($message) || strlen($message) < 10 || strlen($message) > 1000) {
-    header("Location: pages/contact.php?status=invalid");
-    exit();
-}
+// ==================== SANITIZATION & VALIDATION ====================
+$name     = testData($_POST['name'] ?? '');
+$email    = filter_var(testData($_POST['email'] ?? ''), FILTER_SANITIZE_EMAIL);
+$phone    = testData($_POST['phone'] ?? '');
+$product  = testData($_POST['product'] ?? '');
+$message  = testData($_POST['message'] ?? '');
 
-// Send email (basic mail() – upgrade to PHPMailer after hosting)
-$to = "info@greengenesis.co.tz";
-$subject = "New Website Inquiry - $product";
-$body = "Name: $name\nEmail: $email\nPhone: $phone\nInterested In: $product\nMessage:\n$message";
-$headers = "From: no-reply@greengenesis.co.tz\r\nReply-To: $email\r\n";
+$errors = [];
+if (strlen($name) < 2 || strlen($name) > 100) $errors[] = "Name invalid";
+if (!filter_var($email, FILTER_VALIDATE_EMAIL)) $errors[] = "Email invalid";
+if (!preg_match('/^\+?[0-9]{9,15}$/', $phone)) $errors[] = "Phone invalid";
+if (strlen($message) < 10) $errors[] = "Message too short";
 
-if (mail($to, $subject, $body, $headers)) {
-    header("Location: pages/contact.php?status=success");
-} else {
+if (!empty($errors)) {
     header("Location: pages/contact.php?status=error");
+    exit;
 }
-exit();
+
+// ==================== PHPMailer + GMAIL SMTP ====================
+require_once 'includes/PHPMailer/src/Exception.php';
+require_once 'includes/PHPMailer/src/PHPMailer.php';
+require_once 'includes/PHPMailer/src/SMTP.php';
+
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
+$mail = new PHPMailer(true);
+
+try {
+    // === GMAIL SMTP SETTINGS  ===
+    $mail->isSMTP();
+    $mail->Host       = 'smtp.gmail.com';
+    $mail->SMTPAuth   = true;
+    $mail->Username   = 'greengenesisinfo@gmail.com';   
+    $mail->Password   = 'abcd efgh ijkl mnop';            
+    $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+    $mail->Port       = 587;
+
+    // Sender & Recipient
+    $mail->setFrom('greengenesisafrica@gmail.com', 'Green Genesis Africa LTD');
+    $mail->addAddress('greengenesisafrica@gmail.com', 'Green Genesis Africa'); 
+    $mail->addReplyTo($email, $name);
+
+    // Content
+    $mail->isHTML(true);
+    $mail->Subject = "New Inquiry from Website - $name";
+    $mail->Body    = "
+        <h3>New Inquiry Received</h3>
+        <p><strong>Name:</strong> $name</p>
+        <p><strong>Email:</strong> $email</p>
+        <p><strong>Phone:</strong> $phone</p>
+        <p><strong>Interested In:</strong> $product</p>
+        <p><strong>Message:</strong><br>$message</p>
+        <hr>
+        <small>Sent from Green Genesis Africa Website</small>
+    ";
+
+    $mail->send();
+
+    // Success
+    header("Location: pages/contact.php?status=success");
+    exit;
+
+} catch (Exception $e) {
+    header("Location: pages/contact.php?status=error");
+    exit;
+}
 ?>

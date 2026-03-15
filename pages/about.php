@@ -16,20 +16,20 @@ include '../includes/header.php';
   <div class="container">
     <div class="row align-items-start mx-auto g-5">
       <div class="col-lg-6" data-aos="fade-right">
-        <h2 class="mb-4">About Us</h2>
-        <p>Green Genesis Africa Limited is a growing agribusiness company based in Tanzania, engaged in agricultural production, trading, and supply for both domestic and export markets. The company manages approximately 150 hectares of farmland located in Tabora and Urambo, primarily dedicated to tobacco production, alongside maize, avocado, and livestock value chains.</p>
+        <h2 class="mb-4 section-heading text-dark">About Us</h2>
+        <p>Green Genesis Africa Limited is a growing agribusiness company based in Tanzania, engaged in agricultural production, trading, and supply for both domestic and export markets. The company manages approximately 150 acres (60.7 hectare) of farmland located in Tabora and Urambo, primarily dedicated to tobacco production, alongside maize, avocado, and livestock value chains.</p>
         <p>In addition to own-farm production, we operate a strong aggregation and sourcing network across multiple regions of Tanzania:</p>
         <ul class="list-unstyled">
-          <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Maize sourced from Songwe, Songea, and Rukwa Regions</li>
+          <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Maize sourced from Songwe, Songea, Dodoma and Rukwa Regions</li>
           <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>Avocado sourced from Njombe, Mbeya, Kagera (Ngara), and Songwe Regions (Hass, Fuerte, local varieties for oil processing)</li>
-          <li><i class="fas fa-check-circle text-success me-2"></i>Livestock (cattle, goats, sheep) sourced from Manyara, Arusha, and Shinyanga Regions</li>
+          <li><i class="fas fa-check-circle text-success me-2"></i>Livestock (cattle, goats, sheep) sourced from Manyara, Arusha, Mwanza and Shinyanga Regions</li>
         </ul>
         <p class="mt-3">We focus on commercial-scale operations, quality assurance, efficient supply chain management, value addition, export expansion, and strategic partnerships to enhance profitability and reduce risks.</p>
       </div>
 
       <div class="col-lg-6" data-aos="fade-left">
         <div class="ratio ratio-4x3 shadow-lg rounded overflow-hidden">
-          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d254393.1560267189!2d32.61354022554511!3d-4.957439966420304!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19b6bf81c36985eb%3A0xec64a9263269d68e!2sNtalikwa!5e0!3m2!1sen!2stz!4v1770735311788!5m2!1sen!2stz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d8138196.299950541!2d23.492671874999996!3d-5.147312499999981!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19b6bf005b0a43e7%3A0xb017c2a4e5940a33!2sGGA%20AGRO%20PARK!5e0!3m2!1sen!2stz!4v1773458897815!5m2!1sen!2stz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
         <p class="text-center mt-3 small text-muted">Primary farmland in Tabora and Urambo, with sourcing across Tanzania</p>
       </div>
@@ -39,6 +39,7 @@ include '../includes/header.php';
     <div class="row mt-5 mx-auto" data-aos="fade-up">
       <div class="col-12">
         <h2 class="text-center mb-2">Our Journey: Company History</h2>
+        <div class="title-heading-line mb-3"></div>
         <div class="timeline-simple position-relative py-5 px-2">
           <!-- Timeline Items -->
            <!-- 2024 -->

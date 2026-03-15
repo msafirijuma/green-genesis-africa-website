@@ -1,0 +1,22 @@
+# .htaccess for Assets/ Folder 
+
+# Enable Rewrite Engine if needed
+RewriteEngine On
+
+# Prevent directory listing 
+Options -Indexes
+
+# Anti-hotlinking for images (prevent stealing, but allow your site to load)
+RewriteCond %{HTTP_REFERER} !^$
+RewriteCond %{HTTP_REFERER} !^http(s)?://(www\.)?greengenesisafrica.co.tz [NC]
+# RewriteRule \.(jpg|jpeg|png|gif|svg|css|js)$ - [NC,F,L]
+
+# Allow access to files
+Order allow,deny
+Allow from all
+
+# Compression for faster loading
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE image/jpeg image/png image/gif image/svg+xml text/css application/javascript
+</IfModule>
+

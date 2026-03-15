@@ -74,34 +74,34 @@ $configSiteName = $config['site_name'];
 </section>
 
 <!-- Quick Intro Cards -->
-<section class="py-5 mt-5" data-aos="zoom-in" data-aos-duration="800">
+<section class="py-5 mt-3" data-aos="zoom-in" data-aos-duration="800">
   <div class="container text-center">
-    <h2 class="mb-4">Welcome to <?php echo $configSiteName; ?></h2>
+    <h2 class="mb-4">Welcome to <span class="span-title-color"><?php echo $configSiteName; ?></span></h2>
     <p class="lead mb-5">A growing agribusiness committed to sustainable production, trading, and supply of high-quality products across Tanzania and beyond.</p>
     <div class="row justify-content-center mx-auto">
       <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="100">
-        <div class="card h-100 border-0 shadow-sm">
+        <div class="card h-100 border-1 shadow-sm">
           <div class="card-body">
             <i class="fas fa-seedling fa-3x text-success mb-3"></i>
-            <h5>Sustainable Practices</h5>
+            <h5 class="card-title" style="color: #ff9900">Sustainable Practices</h5>
             <p>Eco-friendly farming, water conservation, and soil health for long-term impact.</p>
           </div>
         </div>
       </div>
       <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="200">
-        <div class="card h-100 border-0 shadow-sm">
+        <div class="card h-100 border-1 shadow-sm">
           <div class="card-body">
             <i class="fas fa-globe-africa fa-3x text-success mb-3"></i>
-            <h5>Wide Network</h5>
+            <h5 class="card-title" style="color: #ff9900">Wide Network</h5>
             <p>Sourcing from multiple regions: Tabora, Mbeya, Songwe, Sumbawanga, Songea,  Arusha, and more.</p>
           </div>
         </div>
       </div>
       <div class="col-md-4 mb-4" data-aos="fade-up" data-aos-delay="300">
-        <div class="card h-100 border-0 shadow-sm">
+        <div class="card h-100 border-1 shadow-sm">
           <div class="card-body">
             <i class="fas fa-handshake fa-3x text-success mb-3"></i>
-            <h5>Partnerships</h5>
+            <h5 class="card-title" style="color: #ff9900">Partnerships</h5>
             <p>Collaborating with farmers groups, processors, and export partners.</p>
           </div>
         </div>
@@ -114,18 +114,17 @@ $configSiteName = $config['site_name'];
 <!-- Google Maps Location -->
 <section class="py-5 pt-4 bg-white" id="location-map" data-aos="fade-up" data-aos-duration="800">
   <div class="container">
-    <h2 class="text-center mb-4">Our Operations in Tanzania</h2>
+    <h2 class="text-center">Our Operations in Tanzania</h2>
+    <div class="title-heading-line mb-3"></div>
     <p class="text-center lead mb-4">Headquartered in Dar es Salaam, with farmland in Tabora & Urambo, and sourcing across regions like Mbeya, Njombe, Arusha, and more.</p>
-    <div class="ratio ratio-16x9 rounded overflow-hidden shadow">
-      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31693.132833751697!2d39.24735081083983!3d-6.8133731999999965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b1901e28bc7%3A0x2917b99eeb36e7bc!2sSeifee%20Mansion!5e0!3m2!1sen!2stz!4v1770733080356!5m2!1sen!2stz" 
-        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-      </iframe>
+    <div class="rounded overflow-hidden shadow">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.6416482791865!2d39.28082477413986!3d-6.813367866639729!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4b1901e28bc7%3A0x2917b99eeb36e7bc!2sSeifee%20Mansion!5e0!3m2!1sen!2stz!4v1773459019929!5m2!1sen!2stz" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
     <p class="text-center mt-3 small text-muted">
       Approximate base in Dar es Salaam. Explore our sourcing regions on the map.
     </p>
     <div class="text-center mt-4">
-      <a href="https://www.google.com/maps/search/?api=1&query=Tabora,+Tanzania" target="_blank" class="btn btn-outline-success me-0 me-lg-2">
+      <a href="" target="_blank" class="btn btn-outline-success me-0 me-lg-2">
         View Tabora Farmland <i class="fas fa-external-link-alt ms-2"></i>
       </a>
       <a href="pages/contact.php" class="btn btn-primary mt-2 mt-lg-0">
@@ -138,14 +137,15 @@ $configSiteName = $config['site_name'];
 <!-- Zones Map  -->
 <section class="pt-4 pb-5 bg-white" id="operations-map" data-aos="fade-up">
   <div class="container text-center">
-    <h2 class="mb-4">Our Sourcing Network Across Tanzania</h2>
+    <h2 class="title-heading">Our Sourcing Network Across Tanzania</h2>
+    <div class="title-heading-line mb-3"></div>
     <p class="lead mb-4">Our network spans multiple zones for reliable supply of maize, avocado, tobacco, livestock, and more.</p>
 
     <!-- Simple Zone Cards -->
     <div class="row g-4 justify-content-center mx-auto py-4 px-2 shadow-sm rounded">
       <!-- Northern Zone -->
       <div class="col-md-4 col-lg-3">
-        <div class="card zone-card border-0 shadow-lg text-center h-100">
+        <div class="card zone-card border-1 shadow-lg text-center h-100">
           <div class="card-body py-5">
             <h4 class="text-success">Northern Zone</h4>
             <p class="text-muted">Kilimanjaro, Arusha & Manyara area</p>
@@ -159,7 +159,7 @@ $configSiteName = $config['site_name'];
 
       <!-- Coastal Zone -->
       <div class="col-md-4 col-lg-3">
-        <div class="card zone-card border-0 shadow-lg text-center h-100">
+        <div class="card zone-card border-1 shadow-lg text-center h-100">
           <div class="card-body py-5">
             <h4 class="text-success">Coastal Zone</h4>
             <p class="text-muted">Tanga, Pwani, Mtwara and Lindi</p>
@@ -173,7 +173,7 @@ $configSiteName = $config['site_name'];
 
       <!-- Central Zone -->
       <div class="col-md-4 col-lg-3">
-        <div class="card zone-card border-0 shadow-lg text-center h-100">
+        <div class="card zone-card border-1 shadow-lg text-center h-100">
           <div class="card-body py-5">
             <h4 class="text-success">Central Zone</h4>
             <p class="text-muted">Dodoma, Singida and Tabora</p>
@@ -187,7 +187,7 @@ $configSiteName = $config['site_name'];
 
       <!-- Southern Highland Zone -->
       <div class="col-md-4 col-lg-3">
-        <div class="card zone-card border-0 shadow-lg text-center h-100">
+        <div class="card zone-card border-1 shadow-lg text-center h-100">
           <div class="card-body py-5">
             <h4 class="text-success">Southern Highland Zone</h4>
             <p class="text-muted">Mbeya, Songwe, Sumbawanga, Songea and Njombe</p>
@@ -242,31 +242,7 @@ $configSiteName = $config['site_name'];
           <li class="list-group-item">Mtwara</li>
           <li class="list-group-item">Lindi</li>
         </ul>
-        <p class="mt-4">This zone supports our avocado and livestock sourcing.</p>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- Modal for Central Zone -->
-<div class="modal fade" id="modalCentralZone" tabindex="-1" aria-labelledby="modalCentralZoneLabel" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content">
-      <div class="modal-header bg-success text-white">
-        <h5 class="modal-title" id="modalCentralZoneLabel">Central Zone</h5>
-        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <p class="lead">Key sourcing regions in the Central Zone:</p>
-        <ul class="list-group list-group-flush">
-          <li class="list-group-item">Dodoma</li>
-          <li class="list-group-item">Singida</li>
-          <li class="list-group-item">Tabora</li>
-        </ul>
-        <p class="mt-4">This zone is a major contributor to our maize, tobacco, and livestock supply chains.</p>
+        <p class="mt-4">This zone supports our Avocado, Spice and Cashew Nuts sourcing.</p>
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -316,7 +292,7 @@ $configSiteName = $config['site_name'];
           <li class="list-group-item">Songea</li>
           <li class="list-group-item">Njombe</li>
         </ul>
-        <p class="mt-4">This zone is a major contributor to our maize, avocado, and livestock supply chains.</p>
+        <p class="mt-4">This zone is a major contributor to our maize and avocado.</p>
       </div>
       <div class="modal-footer">
         <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -334,19 +310,19 @@ $configSiteName = $config['site_name'];
         <div class="carousel-item active">
           <div class="text-center px-5">
             <p class="lead fst-italic">"Our yields have doubled since partnering with Green Genesis. The quality seeds and training have transformed our farm and family life."</p>
-            <p class="fw-bold">- Mama Aisha, Mbeya Region Farmer</p>
+            <p class="fw-bold">- Jackson Razor Kawemba</p>
           </div>
         </div>
         <div class="carousel-item">
           <div class="text-center px-5">
             <p class="lead fst-italic">"Green Genesis has given our cooperative stable markets and fair prices. We can now invest in education and health."</p>
-            <p class="fw-bold">- Mr. Juma, Songwe Cooperative Leader</p>
+            <p class="fw-bold">- Estar Giyaka</p>
           </div>
         </div>
         <div class="carousel-item">
           <div class="text-center px-5">
             <p class="lead fst-italic">"Sustainable practices taught by Green Genesis have restored our soil health and reduced costs significantly."</p>
-            <p class="fw-bold">- Mrs. Fatuma, Tabora Farmer</p>
+            <p class="fw-bold">- John Ralyuu</p>
           </div>
         </div>
       </div>
@@ -366,7 +342,7 @@ $configSiteName = $config['site_name'];
     <div class="row text-center">
       <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="100">
         <h3 class="display-4 fw-bold text-success counter" data-target="150">0</h3>
-        <p class="lead">Hectares of Farmland Managed</p>
+        <p class="lead">Acres of Farmland Managed</p>
       </div>
       <div class="col-md-3 mb-4" data-aos="zoom-in" data-aos-delay="200">
         <h3 class="display-4 fw-bold text-success counter" data-target="500">0</h3>
@@ -384,10 +360,86 @@ $configSiteName = $config['site_name'];
   </div>
 </section>
 
-<!-- Team Section -->
-<section class="pb-5 pt-2 bg-light" data-aos="fade-up">
+<!-- Export Countries Section -->
+<section class="pb-5 bg-light" id="export-countries" data-aos="fade-up">
   <div class="container">
-    <h2 class="text-center mb-5">Meet Our Dedicated Team</h2>
+    <h2 class="text-center">Countries We Export To</h2>
+    <div class="title-heading-line mb-5"></div>
+    <div class="row g-4 justify-content-center">
+      <!-- Kenya -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card border-1 shadow h-100 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Flag_of_Kenya.svg" alt="Kenya Flag" class="card-img-top p-3" style="height: 150px; object-fit: contain;">
+          <div class="card-body">
+            <h5 class="card-title">Kenya</h5>
+            <p class="card-text small text-muted">Partner for sustainable products export.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Uganda -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card border-1 shadow h-100 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Flag_of_Uganda.svg" alt="Uganda Flag" class="card-img-top p-3" style="height: 150px; object-fit: contain;">
+          <div class="card-body">
+            <h5 class="card-title">Uganda</h5>
+            <p class="card-text small text-muted">Key market for our agricultural goods.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rwanda -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card border-1 shadow h-100 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Flag_of_Rwanda.svg" alt="Rwanda Flag" class="card-img-top p-3" style="height: 150px; object-fit: contain;">
+          <div class="card-body">
+            <h5 class="card-title">Rwanda</h5>
+            <p class="card-text small text-muted">Expanding trade in the region.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- UAE -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card border-1 shadow h-100 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/Flag_of_the_United_Arab_Emirates.svg" alt="UAE Flag" class="card-img-top p-3" style="height: 150px; object-fit: contain;">
+          <div class="card-body">
+            <h5 class="card-title">UAE</h5>
+            <p class="card-text small text-muted">International partner for premium exports.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- India -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card border-1 shadow h-100 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="India Flag" class="card-img-top p-3" style="height: 150px; object-fit: contain;">
+          <div class="card-body">
+            <h5 class="card-title">India</h5>
+            <p class="card-text small text-muted">Growing market for our products.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Zambia -->
+      <div class="col-md-4 col-lg-3">
+        <div class="card border-1 shadow h-100 text-center">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/Flag_of_Zambia.svg" alt="Zambia Flag" class="card-img-top p-3" style="height: 150px; object-fit: contain;">
+          <div class="card-body">
+            <h5 class="card-title">Zambia</h5>
+            <p class="card-text small text-muted">Strategic export destination in Southern Africa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Section -->
+<section class="pb-5 pt-5 bg-light" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center title-heading">Meet Our Dedicated Team</h2>
+    <div class="title-heading-line mb-3"></div>
     <p class="text-center lead mb-5">Driving innovation, quality, and sustainability in Tanzanian agriculture.</p>
     <div class="row justify-content-center mx-auto">
       <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-left" data-aos-delay="100">
@@ -398,11 +450,11 @@ $configSiteName = $config['site_name'];
             <p class="text-muted">Director</p>
             <p>Strategic management, business development, operations oversight.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
             <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
             <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
             <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
       <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-left" data-aos-delay="200">
@@ -413,31 +465,60 @@ $configSiteName = $config['site_name'];
             <p class="text-muted">Operation & Quality Assurance Manager</p>
             <p>Eugenia ensures product quality through inspections and audits.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
             <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
             <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
             <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
       <div class="col-md-6 col-lg-4 mb-4" data-aos="fade-left" data-aos-delay="200">
         <div class="card text-center border-1 shadow-sm">
-          <img src="assets/images/team/anita-mtalemwa.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="Eugenia Antony" style="width:150px;height:150px;object-fit:cover;">
+          <img src="assets/images/team/anita-mtalemwa.jpg" class="card-img-top rounded-circle mx-auto mt-3" alt="Anitha Mtalemwa" style="width:150px;height:150px;object-fit:cover;">
           <div class="card-body">
-            <h5>Anita Mtalemwa</h5>
-            <p class="text-muted">Operation & Quality Assurance Manager</p>
-            <p>Anitha ensures product quality through inspections and audits.</p>
+            <h5>Anitha Mtalemwa</h5>
+            <p class="text-muted">Sales & Marketing Manager</p>
+            <p>Anitha handles market development, network distribution, and customer relations.</p>
           </div>
-          <div class="card-footer bg-success text-white">
+          <!-- <div class="card-footer bg-success text-white">
             <a href="https://facebook.com/greengenesis" target="_blank" class="text-white me-3"><i class="fab fa-facebook fa-xl"></i></a>
             <a href="https://instagram.com/greengenesis_africa" target="_blank" class="text-white me-3"><i class="fab fa-instagram fa-xl"></i></a>
             <a href="https://twitter.com/greengenesis_tz" target="_blank" class="text-white"><i class="fab fa-twitter fa-xl"></i></a>
-          </div>
+          </div> -->
         </div>
       </div>
     </div>
     <div class="text-center mt-4">
       <a href="pages/team.php" class="btn btn-primary">View Full Team</a>
+    </div>
+  </div>
+</section>
+
+<!-- Trusted Industry Partners Section with Marquee Scrolling -->
+<section class="py-5 bg-white" id="trusted-partners" data-aos="fade-up">
+  <div class="container">
+    <h2 class="text-center title-heading">Our Trusted Industry Partners</h2>
+    <div class="title-heading-line mb-5"></div>
+    <div class="marquee-wrapper overflow-hidden d-flex justify-content-center" style="width: 80%; position: relative; height: 250px; margin: 0 auto;">
+      <div class="marquee d-flex align-items-center">
+        <!-- Original logos -->
+        <img title="Cooperative and Rural Development Bank" src="assets/images/partners/crdb-logo.png" alt="CRDB Logo">
+        <img title="National Bank of Commerce" src="assets/images/partners/nbc-logo.png" alt="NBC Logo">
+        <img title="Tanzania Plant Health and Pesticides Authority" src="assets/images/certifications/tphpa-logo.png" alt="TPHPA Logo">
+        <img title="Trade Tanzania" src="assets/images/partners/tan-trade-logo.jpg" alt="Trade Tanzania Logo">
+        <img title="eKilimo" src="assets/images/certifications/e-kilimo-logo.png" alt="eKilimo Logo">
+        <img title="COPRA" src="assets/images/partners/copra-logo.png" alt="COPRA Logo">
+        <img title="Tanzania Tobacco Board" src="assets/images/certifications/ttb-logo.jfif" alt="TTB Logo">
+
+        <!-- Multiple instances for seamless loop --> 
+        <!-- <img title="Cooperative and Rural Development Bank" src="assets/images/partners/crdb-logo.png" alt="CRDB Logo">
+        <img title="National Bank of Commerce" src="assets/images/partners/nbc-logo.png" alt="NBC Logo">
+        <img title="Tanzania Plant Health and Pesticides Authority" src="assets/images/certifications/tphpa-logo.png" alt="TPHPA Logo">
+        <img title="Trade Tanzania" src="assets/images/partners/tan-trade-logo.jpg" alt="Trade Tanzania Logo">
+        <img title="eKilimo" src="assets/images/certifications/e-kilimo-logo.png" alt="eKilimo Logo">
+        <img title="COPRA" src="assets/images/partners/copra-logo.png" alt="COPRA Logo">
+        <img title="Tanzania Tobacco Board" src="assets/images/certifications/ttb-logo.jfif" alt="TTB Logo">  -->
+      </div>
     </div>
   </div>
 </section>

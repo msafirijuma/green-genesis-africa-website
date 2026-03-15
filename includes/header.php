@@ -62,4 +62,4 @@
   </nav>
 
   <!-- Main content starts here -->
-  <main class="pt-5 mt-5">  <!-- Padding kwa fixed navbar -->
+  <main class="pt-5 mt-5">

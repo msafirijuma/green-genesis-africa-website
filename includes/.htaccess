@@ -1,0 +1,4 @@
+# .htaccess for Includes/ Folder
+# Block all access to this directory (protect PHP includes)
+Order allow,deny
+Deny from all

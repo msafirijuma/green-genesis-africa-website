@@ -14,7 +14,8 @@ include '../includes/header.php';
 <!-- Team Motivation -->
 <section class="pt-5 bg-light">
   <div class="container text-center">
-    <h2 class="mb-4">Driven by Vision and Forward Momentum</h2>
+    <h2 class="mb-2">Driven by Vision and Forward Momentum</h2>
+    <div class="title-heading-line mb"></div>
     <p class="lead mb-5">Our team is fueled by a shared passion for progress - pushing boundaries in farming technology, expanding opportunities, and securing financial strength to turn sustainable ideas into lasting impact. Every decision is guided by one goal: to create value today while building a resilient, profitable future for Tanzanian agriculture and the communities we serve.</p>
   </div>
 </section>
@@ -89,25 +90,25 @@ include '../includes/header.php';
     <!-- Stats Counters Section -->
     <div class="row text-center mt-5 pt-4 pt-lg-5 mx-auto" data-aos="zoom-in">
       <div class="col-md-3 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold counter" data-target="150">0</h3>
           <p class="lead">Hectares Managed</p>
         </div>
       </div>
       <div class="col-md-3 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold counter" data-target="8">0+</h3>
           <p class="lead">Sourcing Regions</p>
         </div>
       </div>
       <div class="col-md-3 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold counter" data-target="30">0%</h3>
           <p class="lead">Yield Improvement Potential</p>
         </div>
       </div>
       <div class="col-md-3 mb-4">
-        <div class="p-4 bg-white shadow rounded">
+        <div class="card p-4 bg-white shadow rounded">
           <h3 class="text-success display-5 fw-bold counter" data-target="100">0%</h3>
           <p class="lead">Commitment to Sustainability</p>
         </div>

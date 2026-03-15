@@ -14,7 +14,7 @@ include '../includes/header.php';
 <a href="https://wa.me/255655722241" 
     title="Open WhatsApp Chat"
     target="_blank" 
-    class="whatsapp-float position-fixed bottom-50 end-0 m-4 btn btn-success btn-md rounded-circle shadow-md d-flex align-items-center justify-content-center" 
+    class="whatsapp-float position-fixed bottom-50 start-0 m-4 btn btn-success btn-md rounded-circle shadow-md d-flex align-items-center justify-content-center" 
     style="z-index: 9999; width:65px; height:65px; font-size:2.0rem; animation: pulse 2s infinite;">
     <i class="fab fa-whatsapp"></i>
 </a>
